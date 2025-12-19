@@ -2,7 +2,7 @@
 
 ---
 
-A simple Android app written in Kotlin that implements MVVM, Clean Architecture patterns. Main libs used:
+A simple Android app written in Kotlin that implements MVVM, Clean Architecture patterns and works with randomusers.me REST API. Main libs used:
 
 1. Jetpack Compose
 
